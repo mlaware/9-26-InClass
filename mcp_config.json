@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sqlite-employees": {
+      "command": "python",
+      "args": ["mcp_sqlite_server.py"],
+      "cwd": "C:\\Users\\there\\OneDrive\\Desktop\\AiDD Files\\InClassWork\\9-26 InClass"
+    }
+  }
+}
